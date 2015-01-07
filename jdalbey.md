@@ -5,6 +5,9 @@ Software for Dr. Dalbey's [CPE103](http://users.csc.calpoly.edu/~jdalbey/103/ind
    * [GUI_Extension](http://home.pf.jcu.cz/~gbluej/) for BlueJ
    * [Checkstyle Extension](http://www.csc.calpoly.edu/%7Ejdalbey/SWE/Tools/checkstyle308-extension.jar)
      * [Checkstyle configuration file](https://www.csc.calpoly.edu/~jdalbey/103/Projects/103style.xml)
+   * [BlueJ LOC Counter](http://sourceforge.net/projects/bluejloccounter/files/)
+   * [BlueJCoverage](https://github.com/gliy/BlueJCoverage/blob/master/CoverageExtension-1.1.jar?raw=true)
+   * `unittest.tmpl` provided
  * [NetBeans](https://netbeans.org/) 8
    * [format configuration](http://www.csc.calpoly.edu/~jdalbey/308/Assign/NBFormatOptions.zip) (see [directions](https://wiki.csc.calpoly.edu/csc308/wiki/NBCodeFormatting))
    * Jacoco plugin (NetBeans Plugin Center)
